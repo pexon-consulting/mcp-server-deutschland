@@ -769,6 +769,19 @@ server:
   hinweis: Kein Angebot der Finanzverwaltung. Füllt Formulare im ELSTER-Webportal aus und führt die Portal-Prüfungen aus; das Absenden bleibt beim Menschen im Browser.
   quelle: https://github.com/Infraviored/elster-mcp-server
   geprueft_am: 2026-10-19
+- name: Fin3000 MCP Server
+  kategorie: Buchhaltung und Steuern
+  system: Fin3000
+  url: https://fin3000.com/mcp/
+  typ: offiziell
+  herkunft: Ideal3000 GmbH
+  transport: remote-gehostet
+  auth: OAuth 2.1
+  zugriff: lesen-schreiben
+  lizenz: proprietär
+  hinweis: Endpunkt https://api.fin3000.com/mcp. Umsätze buchen, Belege zuordnen, Rechnungsentwürfe, Auswertungen und Vorbereitung der Umsatzsteuer-Voranmeldung. Schreibbereiche gibt der Kontoinhaber einzeln frei. Die Abgabe über ELSTER erfolgt in der App, nicht über MCP.
+  quelle: https://fin3000.com/mcp/
+  geprueft_am: 2026-12-25
 # ---------------------------------------------------------------- E-Rechnung
 - name: e-rechnung (erechnung-mcp)
   kategorie: E-Rechnung
