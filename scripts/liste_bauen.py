@@ -121,6 +121,7 @@ HERSTELLER_QUELLEN: dict[str, list[str]] = {
     "PayPal": ["paypal.com"],
     "Mollie": ["mollie.com"],
     "Qonto": ["qonto.com"],
+    "Ideal3000 GmbH": ["fin3000.com"],
 }
 
 TYP_ANZEIGE = {"offiziell": "offiziell", "community": "Community", "kommerziell": "kommerziell"}
