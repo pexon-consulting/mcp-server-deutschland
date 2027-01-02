@@ -770,6 +770,19 @@ server:
   quelle: https://github.com/Infraviored/elster-mcp-server
   geprueft_am: 2026-10-19
 # ---------------------------------------------------------------- E-Rechnung
+- name: Octobooks
+  kategorie: Buchhaltung und Steuern
+  system: Octobooks
+  url: https://octobooks.ai/de/hilfe/claude-verbinden.html
+  typ: offiziell
+  herkunft: Octobooks
+  transport: remote-gehostet
+  auth: Anmeldung beim Octobooks-Konto
+  zugriff: lesen-schreiben
+  lizenz: proprietär
+  hinweis: Buchhaltung für Firmen in Deutschland, Österreich und im Vereinigten Königreich; Adresse https://mcp.octobooks.ai. Was eine Verbindung darf, wählt der Nutzer bei der Anmeldung. Übermittelt die Umsatzsteuer-Voranmeldung nicht selbst an ELSTER.
+  quelle: https://octobooks.ai/de/hilfe/claude-verbinden.html
+  geprueft_am: 2027-01-02
 - name: e-rechnung (erechnung-mcp)
   kategorie: E-Rechnung
   system: XRechnung und ZUGFeRD

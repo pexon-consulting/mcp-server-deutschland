@@ -4,7 +4,7 @@ Diese Liste sammelt MCP-Server für Geschäftssysteme, die in Deutschland verbre
 
 Grundlagen: [Was ist ein MCP-Server?](anleitungen/was-ist-ein-mcp-server.md). Vor dem Einsatz: [MCP Sicherheit](anleitungen/mcp-sicherheit.md) und [MCP und DSGVO](anleitungen/mcp-dsgvo.md). Übersicht aller Anleitungen in der [README](../README.md#anleitungen).
 
-**Stand:** 19.10.2026. 138 Einträge, davon 48 offiziell, 88 Community und 2 kommerziell. Die Liste wird aus `daten/server.yaml` erzeugt; Änderungen bitte dort vornehmen.
+**Stand:** 02.01.2027. 139 Einträge, davon 49 offiziell, 88 Community und 2 kommerziell. Die Liste wird aus `daten/server.yaml` erzeugt; Änderungen bitte dort vornehmen.
 
 > **Hinweis:** Technisches Hilfswerk, keine Beratung. Technische Informationen nach Stand 19.10.2026, ohne Gewähr für Vollständigkeit und Richtigkeit. Keine Rechts-, Steuer- oder Datenschutzberatung; die Autoren sind keine Rechtsanwälte, Steuerberater oder Datenschutzbeauftragten. Was ein KI-Assistent mit diesen Servern erzeugt, stammt vom Sprachmodell und nicht von uns; für den Output von KI-Systemen übernehmen wir keine Haftung. Prüfen Sie jede Ausgabe, bevor Sie sie verwenden. Produktnamen sind Marken ihrer Inhaber; es besteht keine Verbindung zu den genannten Herstellern.
 
@@ -20,7 +20,7 @@ Grundlagen: [Was ist ein MCP-Server?](anleitungen/was-ist-ein-mcp-server.md). Vo
 ## Inhalt
 
 - [ERP](#erp) (27)
-- [Buchhaltung und Steuern](#buchhaltung-und-steuern) (18)
+- [Buchhaltung und Steuern](#buchhaltung-und-steuern) (19)
 - [E-Rechnung](#e-rechnung) (6)
 - [CRM und Vertrieb](#crm-und-vertrieb) (13)
 - [BI und Analytics](#bi-und-analytics) (10)
@@ -87,6 +87,7 @@ Anleitung: [MCP Buchhaltung](anleitungen/buchhaltung-mcp.md), [MCP-Server für d
 | --- | --- | --- | --- | --- | --- | --- |
 | [Candis Developer MCP](https://developer.candis.io/mcp)<br>Candis | offiziell | gehostet | keine | lesen | proprietär | Nur API-Dokumentation für Entwickler, kein Zugriff auf Belegdaten. |
 | [GetMyInvoices MCP](https://api.getmyinvoices.com/accounts/mcp-v1/public/index.php)<br>GetMyInvoices | offiziell | gehostet | GetMyInvoices-Konto | lesen | proprietär | Zugriff auf Belege und Rechnungen im GetMyInvoices-Konto, nur lesend. |
+| [Octobooks](https://octobooks.ai/de/hilfe/claude-verbinden.html)<br>Octobooks | offiziell | gehostet | Anmeldung beim Octobooks-Konto | lesen und schreiben | proprietär | Buchhaltung für Firmen in Deutschland, Österreich und im Vereinigten Königreich; Adresse https://mcp.octobooks.ai. Was eine Verbindung darf, wählt der Nutzer bei der Anmeldung. Übermittelt die Umsatzsteuer-Voranmeldung nicht selbst an ELSTER. |
 | [mcp-lexware-office](https://github.com/JannikWempe/mcp-lexware-office)<br>Lexware Office (ehemals lexoffice) | Community | stdio | Lexware-API-Schlüssel | lesen und schreiben | MIT | Standardmäßig nur lesend; Schreiben erst nach Freigabe per Umgebungsvariable. Zwei Tools (search, execute) statt eines Tools je Endpunkt. |
 | [Lexware MCP Server (marselsel)](https://github.com/marselsel/Lexware-MCP-Server)<br>Lexware Office (ehemals lexoffice) | Community | stdio und HTTP | Lexware-API-Schlüssel, für HTTP zusätzlich OAuth 2.1 | lesen und schreiben | MIT | Belege werden als Entwurf angelegt; LEXWARE_READ_ONLY=true erzwingt reinen Lesezugriff. |
 | [mcp-sevdesk](https://github.com/nikolausm/mcp-sevdesk)<br>sevdesk | Community | stdio | sevdesk-API-Token | lesen und schreiben | keine | Legt unter anderem Kontakte, Artikel und Transaktionen an. |
